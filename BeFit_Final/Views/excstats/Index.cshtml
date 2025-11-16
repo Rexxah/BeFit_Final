@@ -1,0 +1,31 @@
+﻿@model IEnumerable<BeFit_Final.Models.excstats>
+
+@{
+    ViewData["Title"] = "Exercise Statistics";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Exercise</th>
+            <th>Times Performed</th>
+            <th>Total Repetitions</th>
+            <th>Average Weight</th>
+            <th>Maximum Weight</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var stat in Model)
+        {
+            <tr>
+                <td>@stat.excName</td>
+                <td>@stat.xTimes</td>
+                <td>@stat.xRepeat</td>
+                <td>@stat.avgWeight</td>
+                <td>@stat.maxWeight</td>
+            </tr>
+        }
+    </tbody>
+</table>

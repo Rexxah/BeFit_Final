@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116160421_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BeFit_Final\\Migrations\\20251116160421_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\controllers\\excstatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\controllers\\excstatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\views\\excstats\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\views\\excstats\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\models\\excstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\models\\excstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\controllers\\exccombinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\controllers\\exccombinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\dtos\\excsessioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\dtos\\excsessioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116153026_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BeFit_Final\\Migrations\\20251116153026_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\controllers\\excsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\controllers\\excsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\dtos\\exccombinecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\dtos\\exccombinecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\controllers\\exctypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\controllers\\exctypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\models\\exccombine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\models\\exccombine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\models\\excsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\models\\excsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|c:\\users\\pc\\source\\repos\\befit_final\\befit_final\\models\\exctype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36D406A3-7897-466F-81F3-403A60CE6A0C}|BeFit_Final\\BeFit_Final.csproj|solutionrelative:befit_final\\models\\exctype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116133918_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BeFit_Final\\Migrations\\20251116133918_initstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251116160421_initstart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116160421_initstart.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Migrations\\20251116160421_initstart.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116160421_initstart.cs",
+              "RelativeToolTip": "BeFit_Final\\Migrations\\20251116160421_initstart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:04:21.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "excSessionCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Dtos\\excSessionCreateDto.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Dtos\\excSessionCreateDto.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Dtos\\excSessionCreateDto.cs",
+              "RelativeToolTip": "BeFit_Final\\Dtos\\excSessionCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:01:18.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "applicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\applicationUser.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Models\\applicationUser.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\applicationUser.cs",
+              "RelativeToolTip": "BeFit_Final\\Models\\applicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:36:48.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "excstatsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\excstatsController.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Controllers\\excstatsController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\excstatsController.cs",
+              "RelativeToolTip": "BeFit_Final\\Controllers\\excstatsController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:04:44.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "exccombinesController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\exccombinesController.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Controllers\\exccombinesController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\exccombinesController.cs",
+              "RelativeToolTip": "BeFit_Final\\Controllers\\exccombinesController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwFcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:56:41.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "exccombine.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\exccombine.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Models\\exccombine.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\exccombine.cs",
+              "RelativeToolTip": "BeFit_Final\\Models\\exccombine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:52:40.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251116133918_initstart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116133918_initstart.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Migrations\\20251116133918_initstart.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116133918_initstart.cs",
+              "RelativeToolTip": "BeFit_Final\\Migrations\\20251116133918_initstart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:39:18.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "excstats.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\excstats.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Models\\excstats.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\excstats.cs",
+              "RelativeToolTip": "BeFit_Final\\Models\\excstats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:11:07.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Program.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Program.cs",
+              "RelativeToolTip": "BeFit_Final\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:33:01.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "exctypesController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\exctypesController.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Controllers\\exctypesController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\exctypesController.cs",
+              "RelativeToolTip": "BeFit_Final\\Controllers\\exctypesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:21:25.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "excsessionsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\excsessionsController.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Controllers\\excsessionsController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Controllers\\excsessionsController.cs",
+              "RelativeToolTip": "BeFit_Final\\Controllers\\excsessionsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:23:18.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "excsession.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\excsession.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Models\\excsession.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\excsession.cs",
+              "RelativeToolTip": "BeFit_Final\\Models\\excsession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:51:07.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BeFit_Final\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:11:39.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "exctype.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\exctype.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Models\\exctype.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Models\\exctype.cs",
+              "RelativeToolTip": "BeFit_Final\\Models\\exctype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:43:32.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Views\\excstats\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit_Final\\Views\\excstats\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Views\\excstats\\Index.cshtml",
+              "RelativeToolTip": "BeFit_Final\\Views\\excstats\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T14:05:28.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "excCombineCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Dtos\\excCombineCreateDto.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Dtos\\excCombineCreateDto.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Dtos\\excCombineCreateDto.cs",
+              "RelativeToolTip": "BeFit_Final\\Dtos\\excCombineCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:02:57.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251116153026_initstart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116153026_initstart.cs",
+              "RelativeDocumentMoniker": "BeFit_Final\\Migrations\\20251116153026_initstart.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BeFit_Final\\BeFit_Final\\Migrations\\20251116153026_initstart.cs",
+              "RelativeToolTip": "BeFit_Final\\Migrations\\20251116153026_initstart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:30:26.61Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
